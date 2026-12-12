@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=200&section=header&text=naraSokami&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20developer%20%E2%80%A2%20desktop%20apps%2C%20web%20%26%20systems&descAlignY=58&descSize=18" width="100%" alt="naraSokami" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=200&section=header&text=naraSokami&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20developer%20%E2%80%A2%20desktop%20apps%2C%20web%20and%20systems&descAlignY=58&descSize=18" width="100%" alt="naraSokami" />
 
 <a href="https://github.com/naraSokami">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=560&lines=Building+desktop+apps+with+Tauri+%2B+React;Low-level+work+in+C+and+C%2B%2B;Python+tooling%2C+agents+and+automation;Always+shipping+something+new" alt="Typing intro" />
