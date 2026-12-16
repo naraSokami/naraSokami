@@ -44,12 +44,26 @@
 
 ### 🚀 Featured work
 
+#### 🏮 [Lantern](https://github.com/naraSokami/lantern-releases): learn a language by reading comics
+
+Lantern is a desktop app that turns comics into language lessons. You read a chapter in **Russian** or **French**, and when you don't understand a speech bubble, you open it and go as deep as you need, with explanations in English.
+
+- 💬 **Every bubble explained:** a natural translation, a word-by-word breakdown, and the grammar behind it
+- 🎨 **It remembers what you've met:** new, seen and known words look different, so you only stop on what's new
+- 🔊 **Audio for Russian:** hear individual words, and in voiced chapters whole bubbles read in each character's voice
+- 🃏 **Flashcards built in:** spaced repetition (FSRS), decks, stats and Anki import
+- 🔒 **Local first:** your cards and progress stay on your computer
+
+**Built with** Tauri · React · TypeScript · SQLite, plus a Python pipeline for the language data
+
+➡️ [**Download the latest version for Windows**](https://github.com/naraSokami/lantern-releases/releases/latest)
+
+#### More projects
+
 | Project | What it is | Stack |
 |---|---|---|
-| 🏮 [**Lantern**](https://github.com/naraSokami/lantern-releases) | Desktop app with signed installers and automatic in-app updates | Tauri · React · TypeScript |
-| 🧩 [**olya**](https://github.com/naraSokami/olya) | C++ project | C++ |
-| ⚡ [**laraVite**](https://github.com/naraSokami/laraVite) | Starter tooling to wire Laravel and Vite together | Python · Laravel · Vite |
-| ♟️ [**chessGame**](https://github.com/naraSokami/chessGame) | A playable chess game in the browser | JavaScript |
+| 🖼️ [**nft_mark**](https://github.com/naraSokami/nft_mark) | NFT marketplace: connect a wallet, then create, buy and resell tokens through a smart contract | Solidity · Next.js · Tailwind CSS |
+| ⚡ [**laraVite**](https://github.com/naraSokami/laraVite) | Command-line generator for Laravel: describe a model and it writes the migration, controller, routes and views | Python · Laravel |
 
 ### 📊 GitHub stats
 
